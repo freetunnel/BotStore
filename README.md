@@ -200,11 +200,9 @@ Sebelum menjalankan bot, pastikan telah memiliki:
 
 # 📸 Demo
 
-@ftpttigyt_bot
 > Tambahkan screenshot bot Anda di sini.
 
 ```text
-@ftpttigyt_bot
 assets/menu.png
 assets/payment.png
 assets/admin.png
@@ -222,6 +220,11 @@ Telegram
 
 <a href="https://t.me/freetunnel3">
 <b>@freetunnel3</b>
+</a>
+
+DEMO :
+<a href="https://t.me/ftpttigyt_bot">
+<b>DEMO</b>
 </a>
 
 </div>
