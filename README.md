@@ -151,7 +151,7 @@ Anda memiliki kontrol penuh terhadap source code.
 
 ---
 
-✅ Gratis
+✅ Sekali bayar
 
 Tidak ada biaya bulanan maupun lisensi.
 
@@ -198,11 +198,13 @@ Sebelum menjalankan bot, pastikan telah memiliki:
 
 ---
 
-# 📸 Preview
+# 📸 Demo
 
+@ftpttigyt_bot
 > Tambahkan screenshot bot Anda di sini.
 
 ```text
+@ftpttigyt_bot
 assets/menu.png
 assets/payment.png
 assets/admin.png
